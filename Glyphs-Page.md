@@ -4,7 +4,6 @@ To-do
 
 ## Canvas Toolbar
 
-
 | Icon | Action |
 | :---: | :--- |
 | ![Undo icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_history_undo.png) | Undo. |
