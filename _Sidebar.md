@@ -1,2 +1,2 @@
-* [PixelJ Wiki](https://github.com/mimoguz/pixelj/wiki/PixelJ-wiki)
+* [Wiki Home](https://github.com/mimoguz/pixelj/wiki)
     - [Home Window](https://github.com/mimoguz/pixelj/wiki/Home-Window)
