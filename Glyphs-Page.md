@@ -20,7 +20,7 @@ To-do
 | ![Move left icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_move_left.png) | Move the canvas 1 pixel left. This will clip the left-most column. |
 | ![Move right icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_move_right.png) | Move the canvas 1 pixel right. This will clip the right-most column. |
 | ![Move up icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_move_up.png) | Move the canvas 1 pixel up.  This will clip the top-most row. |
-| ![Move down icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_move_up.png) | Move the canvas 1 pixel down.  This will clip the bottom-most row. |
+| ![Move down icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_move_down.png) | Move the canvas 1 pixel down.  This will clip the bottom-most row. |
 | ![Symmetry icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_symmetry.png) | Toggle horizontal symmetry. The symmetry axis will be the half of the glyph width. |
 | ![Erase icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_canvas_erase.png) | Clean the canvas. |
 
