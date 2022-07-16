@@ -1,6 +1,6 @@
 # Layout
 
-![Project window layout](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/project_window.png)
+![Project window layout](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/project_window_layout.png)
 
 # Pages and Dialogs
 
