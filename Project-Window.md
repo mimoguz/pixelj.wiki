@@ -6,5 +6,5 @@
 
 * [Glyphs Page](https://github.com/mimoguz/pixelj/wiki/Glyphs-Page)
 * Kerning Pairs Page
-* Preview Page
+* [Preview Page](https://github.com/mimoguz/pixelj/wiki/Preview-Page)
 * Export Dialog
