@@ -6,7 +6,7 @@ To-do
 
 
 | Icon | Function |
-| --- | :--- |
+| :---: | :--- |
 | ![Undo icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_history_undo.png) | Undo. |
 | ![Redo icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_history_redo.png) | Redo. |
 | ![Cut icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_clipboard_cut.png) | Cut. |
