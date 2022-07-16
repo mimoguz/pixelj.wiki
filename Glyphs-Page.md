@@ -2,7 +2,7 @@
 
 To-do
 
-## Painter Toolbar
+## Canvas Toolbar
 
 
 | Icon | Action |
