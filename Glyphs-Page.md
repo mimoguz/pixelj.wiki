@@ -4,7 +4,7 @@
 
 * Use the primary mouse button to draw, the secondary mouse button to erase.
 * The pinkish area on the canvas shows the ignored part of the canvas.
-* Every canvas tool has a shortcut key, hover on them to see what they are. Clipboard and history shortcuts only work when the canvas is focused (indicated by a blue rectangle around the canvas). You can click the empty space around the canvas to focus on it too.
+* Every canvas tool has a shortcut key, hover on them to see what they are. Clipboard and history shortcuts only work when the canvas is focused (indicated by a blue rectangle around the canvas). You can click the empty space around the canvas to focus on it without drawing.
 * The width spinner controls per-glyph width. Per-glyph width is ignored if the font is monospaced, but this is not yet visible on the gui. For now, if your font is monospaced, keep this value same with the default glyph width setting.
 * You can select multiple glyphs on the glyph list to remove.
 
