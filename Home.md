@@ -1,6 +1,6 @@
 # Welcome to the PixelJ wiki!
 
-Well, left click to paint, right click to erase. This wiki is a work in progress 🙂.
+This wiki is a work in progress 🙂.
 
 * [Home window](https://github.com/mimoguz/pixelj/wiki/Home-Window)
 * New Project Dialog / Document Settings Dialog
