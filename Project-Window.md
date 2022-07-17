@@ -2,6 +2,10 @@
 
 ![Project window layout](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/project_window_layout.png)
 
+# Main Menu
+
+To-do.
+
 # Pages and Dialogs
 
 * [Glyphs Page](https://github.com/mimoguz/pixelj/wiki/Glyphs-Page)
