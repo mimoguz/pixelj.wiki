@@ -1,8 +1,14 @@
 # Layout
 
-To-do
+![Glpyhs page layout](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/glyphs_page.png)
 
-## Canvas Toolbar
+* Use the primary mouse button to draw, the secondary mouse button to erase.
+* The pinkish area on the canvas shows the ignored part of the canvas.
+* Every canvas tool has a shortcut key, hover on them to see what are they. Clipboard and history shortcuts only work when the canvas is focused (indicated by a blue rectangle around the canvas).
+* Width slider controls per-glyph width. This setting is ignored if the font is monospaced, but not yet visible on the gui. So for now, if your font is monospaced, leave this same with the default glyph widh setting.
+* You can select multiple glyphs on the glyph list to remove.
+
+## Canvas Tools
 
 | Icon | Action |
 | :---: | :--- |
