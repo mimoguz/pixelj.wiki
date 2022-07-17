@@ -29,3 +29,7 @@
 | ![Symmetry icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_symmetry.png) | Toggle horizontal symmetry. The symmetry axis will be the half of the glyph width. |
 | ![Erase icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/pxf_canvas_erase.png) | Clean the canvas. |
 
+# Add Dialog
+
+To-do.
+
