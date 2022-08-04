@@ -1,6 +1,6 @@
 # Layout
 
-![Glpyhs page layout](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/glyphs_page.png)
+![Glpyhs page layout](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/glyphs_page_2022-08-04.png)
 
 * Use the primary mouse button to draw, the secondary mouse button to erase.
 * The pinkish area on the canvas shows the ignored part of the canvas.
