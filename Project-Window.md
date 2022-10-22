@@ -1,6 +1,6 @@
 # Layout
 
-![Project window layout](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/project_window_layout.png)
+![Project window layout](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/project_widow_2022_10_22.png)
 
 # Main Menu
 
