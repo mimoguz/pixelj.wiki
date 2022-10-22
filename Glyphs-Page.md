@@ -27,7 +27,7 @@
 | ![Move up icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/light/pxf_move_up.png) | Move canvas contents 1 pixel up.  This will clip the top-most row. |
 | ![Move down icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/light/pxf_move_down.png) | Move canvas contents 1 pixel down.  This will clip the bottom-most row. |
 | ![Symmetry icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/light/pxf_symmetry.png) | Toggle horizontal symmetry. The symmetry axis will be the half of the glyph width. |
-| ![Erase icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/light/pxf_canvas_erase.png) | Clean the canvas. |
+| ![Erase icon](https://raw.githubusercontent.com/mimoguz/pixelj/main/.github/wiki/icons/light/pxf_erase.png) | Clean the canvas. |
 
 # Add Dialog
 
